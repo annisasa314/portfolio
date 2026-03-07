@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section id="about" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-        <div className="rounded-[32px] border border-slate-200/80 bg-white/85 p-8 shadow-sm backdrop-blur sm:p-10">
+        <div className="rounded-4xl border border-slate-200/80 bg-white/85 p-8 shadow-sm backdrop-blur sm:p-10">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-blue-600">About Me</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
             A hybrid profile for structured operations and digital execution.
