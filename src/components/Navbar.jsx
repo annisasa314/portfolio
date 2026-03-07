@@ -6,7 +6,6 @@ const navItems = [
   { label: 'Experience', href: '#experience' },
   { label: 'Research Admin', href: '#research-admin' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Contact', href: '#contact' },
 ]
 
 export default function Navbar() {
